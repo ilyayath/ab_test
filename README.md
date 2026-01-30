@@ -55,21 +55,6 @@
 2.  **Оптимізація бюджету:** Переглянути доцільність використання Push-повідомлень для цього типу кампаній, оскільки вони показують низький ROI незалежно від дня відправки.
 3.  **Технічний борг:** Перевірити логування подій Push-повідомлень (відсутня подія Open, що ускладнює розрахунок Open Rate).
 
-## Як запустити
-
-1.  Клонуйте репозиторій:
-    ```bash
-    git clone [https://github.com/your-username/ab-test-analysis.git](https://github.com/your-username/ab-test-analysis.git)
-    ```
-2.  Встановіть залежності:
-    ```bash
-    pip install pandas numpy scipy statsmodels seaborn matplotlib tqdm
-    ```
-3.  Запустіть Jupyter Notebook:
-    ```bash
-    jupyter notebook ab_test_analysis.ipynb
-    ```
-
 ## Технології
 
 * **Python** (Pandas, NumPy) — обробка даних.
